@@ -26,3 +26,9 @@ npm ERR! Please try running this command again as root/Administrator.
 - Uninstall node and reinstall WITHOUT using a root user.
 
 - We recommend install Node and npm using the ['Node Version Manager'](https://github.com/creationix/nvm)
+
+## Problem - Instantiating message doesn't go away
+When instantiating a smart contract on a channel sometimes the message doesn't go away. This is due to a problem with the event handler, the issue can be viewed [here](https://jira.hyperledger.org/browse/FABN-954?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel). 
+
+## Resolution
+If you refresh the Blockchain connections tree you should see the instantiated smart contract. If this is the case then you can just close the message saying it is still instantiating. If you don't see the instantiated smart contract then you should view the peer logs to check for any errors that may have happened
