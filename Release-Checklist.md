@@ -1,5 +1,4 @@
-* Create a .vsix from master and complete test checklist ([TBC](https://github.com/IBM-Blockchain/blockchain-vscode-extension/wiki/Test-Checklist))
-** Instructions on how to create a .vsix, follow up the "Usage" section [here] (https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
+* Create a .vsix from master and complete test checklist ([TBC](https://github.com/IBM-Blockchain/blockchain-vscode-extension/wiki/Test-Checklist)). Instructions on how to create a .vsix, follow up the "Usage" section ([here]https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
 * Get a conga comic off Ed
 * [Upload conga comic](https://github.com/congacomic/congacomic.github.io)
 * Update the changelog with changes since last release
