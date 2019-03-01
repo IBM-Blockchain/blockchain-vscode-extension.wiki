@@ -6,7 +6,7 @@ _(Run some of the commands using the Command Palette and others using the UI)_
 
 1. Create a Smart Contract Project
 2. Package Smart Contract
-3. Start the Local Fabric
+3. Start the Local Fabric. Confirm the ports listed under 'fabric_runtime' in the User Settings correctly match the associated docker images
 4. Install Smart Contract
 5. Instantiate Smart Contract _(calling the function 'instantiate' with no arguments)_
 6. Connect to local_fabric in the 'Fabric Gateways' panel and Submit a transaction
@@ -17,7 +17,7 @@ _(Run some of the commands using the Command Palette and others using the UI)_
 11. Go to the VS Code debug tab and select _'Debug Smart Contract'_ (This will install a debug package)
 12. Upgrade Smart Contract with the debug package
 13. Place a breakpoint on a `console.log` in the smart contract code _(for either `transaction1` or `transaction2`)_
-14. Submit the transaction _(this should stop the code at the breakpoint)_
+14. Submit the transaction _(this should stop the code at the breakpoint)_. Add a new transaction, refresh debugging and confirm the new transaction is available for submitting
 
 
 15. Add New Gateway
