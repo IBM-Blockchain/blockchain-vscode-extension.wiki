@@ -1,10 +1,10 @@
-### **Test Checklist to be completed before releasing:**
+### **Test Checklist to be completed before releasing**
 
 Beforehand:
 - Tear down local_fabric
 - Of the commands listed below, run some using the Command Palette (Cmd + Shift + P) and others using the UI
 
-Sample and Home Page operations:
+Sample and Home Page operations
 - Select a Sample from the Home page
 - Clone the Sample repository
 - Open a contract or application and 'Add to Workspace'
@@ -39,7 +39,7 @@ Remote gateway operations
 - Connect and disconnect via the Fabric Gateways panel
 - Edit gateway and edit wallet should open user settings
 
-Tree operations:
+Tree operations
 - Refresh each panel view
 - Import and export a smart contract package
 - Delete a package, gateway, identity and remove a wallet
