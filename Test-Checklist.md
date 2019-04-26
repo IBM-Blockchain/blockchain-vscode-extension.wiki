@@ -1,45 +1,52 @@
-### **Before a new release we MUST do the following:**
+### **Test Checklist to be completed before releasing:**
 
-_(Teardown local_fabric)_
+Beforehand:
+- Tear down local_fabric
+- Of the commands listed below, run some using the Command Palette (Cmd + Shift + P) and others using the UI
 
-_(Run some of the commands using the Command Palette and others using the UI)_
+Sample and Home Page operations:
+- Select a Sample from the Home page
+- Clone the Sample repository
+- Open a contract or application and 'Add to Workspace'
+- Close the home page and open it via the top right hand side Blockchain icon
 
-1. Create a Smart Contract Project
-2. Package Smart Contract
-3. Start the Local Fabric. Confirm the ports listed under 'fabric_runtime' in the User Settings correctly match the associated docker images
-4. Install Smart Contract
-5. Instantiate Smart Contract _(calling the function 'instantiate' with no arguments)_
-6. Connect to local_fabric in the 'Fabric Gateways' panel and Submit a transaction
-7. Generate Tests & Run them
-8. Update the version of the smart contract and Upgrade Smart Contract from 'Open Project' _(calling the function 'instantiate' with no arguments)_
-9. Export Connection Details _(keep a note of the path)_
-10. Toggle the Local Fabric peer to use Development Mode
-11. Go to the VS Code debug tab and select _'Debug Smart Contract'_ (This will install a debug package)
-12. Upgrade Smart Contract with the debug package
-13. Place a breakpoint on a `console.log` in the smart contract code _(for either `transaction1` or `transaction2`)_
-14. Submit the transaction _(this should stop the code at the breakpoint)_. Add a new transaction, refresh debugging and confirm the new transaction is available for submitting
+Local_fabric operations
+- Create a Smart Contract Project
+- Package Smart Contract
+- Start the Local Fabric. Confirm the ports listed under 'fabric_runtime' in the User Settings correctly match the associated docker images
+- Install Smart Contract
+- Instantiate Smart Contract
+- Connect to local_fabric in the 'Fabric Gateways' panel and Evaluate a transaction
+- Generate Smart Contract Tests & Run them
+- Update the version of the smart contract and Upgrade Smart Contract from 'Open Project'
+- Export Connection Profile
+- Toggle the local_fabric peer to use Development Mode
+- Create a new identity from the local_fabric certificate authority
+- Open Fabric Runtime Terminal
+- Restart local_fabric
 
+Debugging
+- Go to the VS Code debug tab and select _'Debug Smart Contract'_ (This will install a debug package)
+- Upgrade Smart Contract with the debug package
+- Place a breakpoint on a `console.log` in the smart contract code _(for either `transaction1` or `transaction2`)_
+- Submit the transaction via the debug toolbar button _(this should stop the code at the breakpoint)_. Add a new transaction, refresh debugging and confirm the new transaction is available for submitting
 
-15. Add New Gateway
-16. Add Connection Profile _(using exported Local Fabric connection profile)_
-17. Use an existing wallet on the file system _(exported Local Fabric wallet)_
-18. Try to connect to new gateway
-19. Edit Gateway should open User Settings
-20. Disconnect and Delete the Gateway
+Remote gateway operations
+- Add New Gateway
+- Add New Wallet
+- Associate the wallet and gateway
+- Add a new identity to the wallet via the certificate and privateKey method
+- Connect and disconnect via the Fabric Gateways panel
+- Edit gateway and edit wallet should open user settings
 
-
-21. Open Fabric Runtime Terminal
-
-
-22. Select a Sample from the Home page
-23. Clone the Sample repository
-24. Open a contract or application and 'Add to Workspace'
-
-
-25. Stop Local Fabric runtime
-26. Teardown Fabric runtime
+Tree operations:
+- Refresh each panel view
+- Import and export a smart contract package
+- Delete a package, gateway, identity and remove a wallet
 
 
 **If any bugs are found, please check [here](https://github.com/IBM-Blockchain/blockchain-vscode-extension/issues?q=is%3Aopen+is%3Aissue+label%3Abug) before creating an issue.**
+
+_Up to date as of v0.4.0_
 
 
