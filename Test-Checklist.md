@@ -8,7 +8,7 @@ Sample and Home Page operations
 - Select a Sample from the Home page
 - Clone the Sample repository
 - Open a contract or application and 'Add to Workspace'
-- Close the home page and open it via the top right hand side Blockchain icon
+- Close the home page and open it via the top right hand side Blockchain icon (The icon only appears if you have something open in VS Code (including the VS Code welcome page). The home page can also be opened using the Command Palette).
 
 Local_fabric operations
 - Create a Smart Contract Project
