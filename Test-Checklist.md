@@ -28,13 +28,13 @@ Local_fabric operations
 Debugging
 - Go to the VS Code debug tab and select _'Debug Smart Contract'_ (This will install a debug package)
 - Upgrade Smart Contract with the debug package
-- Place a breakpoint on a `console.log` in the smart contract code _(for either `transaction1` or `transaction2`)_
+- Place a breakpoint on a line of code inside a transaction
 - Submit the transaction via the debug toolbar button _(this should stop the code at the breakpoint)_. Add a new transaction, refresh debugging and confirm the new transaction is available for submitting
 
 Remote gateway operations
 - Add New Gateway
 - Add New Wallet
-- Associate the wallet and gateway
+- Associate the wallet with the gateway
 - Add a new identity to the wallet via the certificate and privateKey method
 - Connect and disconnect via the Fabric Gateways panel
 - Edit gateway and edit wallet should open user settings
