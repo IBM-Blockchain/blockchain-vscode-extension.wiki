@@ -10,3 +10,4 @@ Requires updates to:
 - ExtensionCommands.ts
 - extension.ts and extension.test.ts
 - a new command file and logic
+See updates [here](https://github.com/IBM-Blockchain/blockchain-vscode-extension/pull/869/) for an example. 
