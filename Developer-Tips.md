@@ -1,0 +1,12 @@
+# Developer Tips
+## Read Me Updates
+We have two readMes. One lives in the top level directory (used by Git) and the other in `client/` which is used by the extension marketplace. The Installation section and the links to gifs are the only differences between the two, so readMe updates must include both files. 
+## Activation Events
+For grpc reasons, we write to our `package.json` activation events upon extension activation. This change to your package.json should not be committed, and the activation events should remain `"*"`. There is a unit test that will fail should you commit the activation events change. 
+## Adding a new command
+Requires updates to:
+- package.json
+- ReadMes
+- ExtensionCommands.ts
+- extension.ts and extension.test.ts
+- a new command file and logic
