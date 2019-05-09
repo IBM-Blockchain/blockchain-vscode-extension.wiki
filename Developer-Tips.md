@@ -1,4 +1,3 @@
-# Developer Tips
 ## Read Me Updates
 We have two readMes. One lives in the top level directory (used by Git) and the other in `client/` which is used by the extension marketplace. The Installation section and the links to images are the only differences between the two, so readMe updates must include both files. 
 
