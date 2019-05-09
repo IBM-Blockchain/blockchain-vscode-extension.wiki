@@ -5,8 +5,9 @@
 * Tell the team to pause master merging
 * Update the changelog with changes since last release
 * Create a draft release with the comic and the changelog
+* Note down the number of installs and downloads
 * Release!
-* Re-run the Travis deploy step (doesn't automatically run do to Windows build failing)
+* Ensure the travis deploy step ran
 * Talk about it on #ibp-vscode-extension
 * Check the automatic version bump worked
 * team PR merging can resume :)
