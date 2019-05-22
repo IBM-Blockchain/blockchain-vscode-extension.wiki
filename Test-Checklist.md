@@ -17,7 +17,7 @@ Local_fabric operations
 - Install Smart Contract
 - Instantiate Smart Contract
 - Connect to local_fabric in the 'Fabric Gateways' panel and Evaluate a transaction
-- Generate Smart Contract Tests & Run them
+- Generate Smart Contract Tests & Run them **must do for JavaScript**
 - Update the version of the smart contract and Upgrade Smart Contract from 'Open Project'
 - Export Connection Profile
 - Toggle the local_fabric peer to use Development Mode
@@ -38,6 +38,7 @@ Remote gateway operations
 - Add a new identity to the wallet via the certificate and privateKey method
 - Connect and disconnect via the Fabric Gateways panel
 - Edit gateway and edit wallet should open user settings
+- export wallet
 
 Tree operations
 - Refresh each panel view
@@ -47,6 +48,6 @@ Tree operations
 
 **If any bugs are found, please check [here](https://github.com/IBM-Blockchain/blockchain-vscode-extension/issues?q=is%3Aopen+is%3Aissue+label%3Abug) before creating an issue.**
 
-_Up to date as of v0.4.0_
+_Up to date as of v1.0.1_
 
 
