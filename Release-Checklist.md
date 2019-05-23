@@ -2,6 +2,7 @@
 * Get a conga comic off Ed
 * [Upload conga comic](https://github.com/congacomic/congacomic.github.io)
 * Tell the team to pause master merging
+* Check the homepage png in the readMe still matches the homepage
 * Update the changelog with changes since last release
 * Create a draft release with the comic and the changelog
 * Note down the number of installs and downloads
