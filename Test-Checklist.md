@@ -16,14 +16,13 @@ Local_fabric operations
 - Start the Local Fabric. Confirm the ports listed under 'fabric_runtime' in the User Settings correctly match the associated docker images
 - Install Smart Contract
 - Instantiate Smart Contract
-- Connect to local_fabric in the 'Fabric Gateways' panel and Evaluate a transaction
+- Connect to Local Fabric in the 'Fabric Gateways' panel and Evaluate a transaction
 - Generate Smart Contract Tests & Run them **must do for JavaScript**
 - Update the version of the smart contract and Upgrade Smart Contract (Using the contract currently open by selecting the option labelled with 'Open Project').
 - Export Connection Profile
-- Toggle the local_fabric peer to use Development Mode
-- Create a new identity from the local_fabric certificate authority
+- Create a new identity from the Local Fabric certificate authority
 - Open Fabric Runtime Terminal
-- Restart local_fabric
+- Restart Local Fabric
 
 Debugging
 - Go to the VS Code debug tab and select _'Debug Smart Contract'_ (This will install a debug package)
