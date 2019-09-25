@@ -8,6 +8,7 @@
 * Note down the number of installs and downloads
 * Release!
 * Ensure the travis deploy step ran
+* Check whether we have added or updated our telemetry and inform team
 * Talk about it on #ibp-vscode-extension
 * Check the automatic version bump worked
 * team PR merging can resume :)
