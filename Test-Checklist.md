@@ -29,6 +29,16 @@ Beforehand:
 **Home Page operations**
 - Close the Home page and open it via the top right hand side Blockchain icon (The icon only appears if you have something open in VS Code (including the VS Code welcome page). The home page can also be opened using the Command Palette).
 
+**Prerequisites Page operations**
+- Open the Prerequisites page using the `View Prerequisites` command - alternatively, uninstall a required dependency such as Docker and reload the window.
+- Toggle the Local Fabric functionality off and on again.
+
+**Tutorial Gallery Page**
+- Open the Tutorial Gallery page either from the Home page, or by running the command `View Tutorial Gallery`.
+
+
+***
+
 **If any bugs are found, please check [here](https://github.com/IBM-Blockchain/blockchain-vscode-extension/issues?q=is%3Aopen+is%3Aissue+label%3Abug) before creating an issue.**
 
 _Up to date as of v1.0.15_
