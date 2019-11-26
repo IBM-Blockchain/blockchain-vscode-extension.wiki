@@ -4,6 +4,12 @@ Beforehand:
 - Tear down the Local Fabric
 - Of the commands listed below, run some using the Command Palette (Cmd + Shift + P) and others using the UI
 
+**Testing migration**
+- Delete the extension directory (by default this is `~/.fabric-vscode`)
+- Using the latest version of the extension (not the test VSIX), start the Local Fabric
+- Install the test VSIX
+- Migration should take place - no errors should be thrown
+
 **Local Fabric operations**
 - Create a Smart Contract Project
 - Package Smart Contract
