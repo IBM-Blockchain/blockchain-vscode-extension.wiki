@@ -18,7 +18,7 @@ Beforehand:
 - Instantiate Smart Contract
 - Connect to Local Fabric in the 'Fabric Gateways'
 - Submit a 'create' transaction and evaluate a 'read' transaction
-- Generate Smart Contract Tests & Run them **must do for JavaScript**
+- Generate Smart Contract tests in all available languages & Run them
 - Update the version of the smart contract and Upgrade Smart Contract
 
 **Debugging**
