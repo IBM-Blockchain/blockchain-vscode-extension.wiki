@@ -29,7 +29,7 @@ Beforehand:
 **Samples operations**
 - Select a Sample from the Home page
 - Clone the Sample repository
-- Open a contract or application and 'Add to Workspace'
+- Click 'Open Locally' on a contract or application and 'Add to Workspace'
 
 **Home Page operations**
 - Close the Home page and open it via the top right hand side Blockchain icon (The icon only appears if you have something open in VS Code (including the VS Code welcome page). The home page can also be opened using the Command Palette).
