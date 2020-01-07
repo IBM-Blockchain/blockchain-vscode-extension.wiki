@@ -23,4 +23,4 @@ OR, the VSIX artefact can be retrieved from the last Azure PR - which should be 
 * Team PR merging can resume :)
 * Inform support team of features, enhancements and bug fixes.
 
-_Up to date as of v1.0.1_
+_Up to date as of v1.0.17_
