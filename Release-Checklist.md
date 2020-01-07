@@ -21,6 +21,6 @@ OR, the VSIX artefact can be retrieved from the last Azure PR - which should be 
 * Talk about it on #ibp-vscode-extension
 * Check the automatic version bump worked
 * Team PR merging can resume :)
-
+* Inform support team of features, enhancements and bug fixes.
 
 _Up to date as of v1.0.1_
