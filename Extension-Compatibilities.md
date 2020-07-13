@@ -1,4 +1,4 @@
-## v1.x of the IBM Blockchain Platform 
+## v1.x of the IBM Blockchain Platform VS Code extension
 
 | Ext. Version | Recommended VS Code version | Fabric Version | fabric-network | fabric-common | fabric-ca-client |
 |--------------|-----------------------------|----------------|----------------|---------------|------------------|
@@ -6,7 +6,7 @@
 
 
 
-## v2.x of the IBM Blockchain Platform 
+## v2.x of the IBM Blockchain Platform VS Code extension
 
 | Ext. Version | Recommended VS Code version | Fabric Version | fabric-network | fabric-common | fabric-ca-client |
 |--------------|-----------------------------|----------------|----------------|---------------|------------------|
