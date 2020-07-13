@@ -36,3 +36,4 @@
 - Make sure the VSIX is installable from VS Code marketplace (this might take a few minutes)
 - Post on #ibp-vscode-extension that release is now available - post a link to entry(s) in GitHub releases 
 - Check whether we have added or updated our telemetry and inform team
+- Update extension compatibility wiki page with new entries
