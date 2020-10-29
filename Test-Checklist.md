@@ -21,7 +21,7 @@ Beforehand:
 - Generate Smart Contract tests in all available languages & Run them
 - Update the version of the smart contract and Upgrade Smart Contract
 
-**Debugging**
+**Debugging** (v1)
 - Go to the VS Code debug tab and select _'Debug Smart Contract'_ (This will install a debug package)
 - Place a breakpoint on a line of code inside a transaction
 - Submit the transaction via the debug toolbar button _(this should stop the code at the breakpoint)_. Add a new transaction, Restart debugging (green icon) and confirm the new transaction is available for submitting
@@ -40,6 +40,7 @@ Beforehand:
 
 **Tutorial Gallery Page**
 - Open the Tutorial Gallery page either from the Home page, or by running the command `View Tutorial Gallery`.
+- Open a tutorial, expand all the sections and check a link to another tutorial.
 
 
 ***
