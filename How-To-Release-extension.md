@@ -10,10 +10,10 @@
     - Get the VSIX off of the commits artefacts in Azure
     - Tell the team to stop merging PRs
     - Share VSIX for testing
-    - This needs to be done for `master` and `v2` 
+    - This needs to be done for `master` (and any other branches we're doing a release for)
 - Select ‘Draft a new release’ from https://github.com/IBM-Blockchain/blockchain-vscode-extension/releases
     - In ‘Tag version’ put the new version, e.g `v1.0.34`, `v2.0.0-beta.4`
-    - The target branch should either be `master` or `v2` depending on whether this is the release for the V1 or V2 of the extension.
+    - The target branch should be `master` (or another branch depending on which branch we're doing a release for).
     - `Release Title` should be the same as `Tag version`, e.g `v1.0.34`
     - In the main input box, this should be the changelog entry - make sure to select `Preview` and check that it renders properly
     - If this is for V2, select `This is a pre-release` - if you forget, this can always be changed afterwards.
