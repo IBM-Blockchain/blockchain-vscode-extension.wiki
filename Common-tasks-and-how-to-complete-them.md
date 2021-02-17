@@ -277,3 +277,17 @@ Transaction data files are in JSON format, but must end with the file extension 
     ]
 
 Note that the `transactionName` is the name of the transaction as defined in your smart contract, whereas `transactionLabel` is a custom label that is used to differentiate between transaction data objects.
+
+
+### Stop VS Code and extensions from updating
+
+As a developer, it might be nice to prevent your VS Code version and extensions from automatically updating - especially if doing a demonstration or lab.
+
+To stop VS Code extensions from updating:
+- Run `>Open User Settings` command
+- Find `Extensions: Auto Update` setting and uncheck it.
+
+To stop the VS Code version from updating:
+- Run `>Open User Settings` command
+- Find `Update: Mode` setting and set to `none`.
+
