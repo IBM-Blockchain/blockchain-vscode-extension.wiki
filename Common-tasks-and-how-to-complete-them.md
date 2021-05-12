@@ -174,19 +174,19 @@ Connect by clicking on a gateway in the `Fabric Gateways` panel, and expand the 
 
 #### Node contract
 
-`fabric-contract-api` & `fabric-shim` should be changed in the `package.json` to use `2.0.0` or greater.
+`fabric-contract-api` & `fabric-shim` should be changed in the `package.json` to use `2.x.x` or greater.
 
 Example:
 ```
 "dependencies": {
-    "fabric-contract-api": "^2.1.1",
-    "fabric-shim": "^2.1.2"
+    "fabric-contract-api": "^2.2.1",
+    "fabric-shim": "^2.2.1"
 },
 ```
 
 #### Java contract
 
-`fabric-chaincode-shim` or `fabric-chaincode-java` should be changed in the `build.gradle` or `pom.xml` to use `2.0.0` or greater.
+`fabric-chaincode-shim` or `fabric-chaincode-java` should be changed in the `build.gradle` or `pom.xml` to use `2.x.x` or greater.
 
 Example:
 ```
@@ -199,14 +199,14 @@ dependencies {
 }
 ```
 
-### Go contract
+#### Go contract
 
 `fabric-contract-api-go` or `fabric-chaincode-go` should be set in the `go.mod` file.
 
 Example:
 ```
 github.com/hyperledger/fabric-chaincode-go v0.0.0-20200424173110-d7076418f212
-github.com/hyperledger/fabric-contract-api-go v1.1.0
+github.com/hyperledger/fabric-contract-api-go v1.1.1
 ```
 
 #### Java functional tests
