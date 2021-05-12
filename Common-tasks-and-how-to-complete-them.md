@@ -184,6 +184,8 @@ Example:
 },
 ```
 
+[For more information check the Node.js chaincode docs](https://hyperledger.github.io/fabric-chaincode-node)
+
 #### Java contract
 
 `fabric-chaincode-shim` or `fabric-chaincode-java` should be changed in the `build.gradle` or `pom.xml` to use `2.x.x` or greater.
@@ -199,6 +201,8 @@ dependencies {
 }
 ```
 
+[For more information check the Java chaincode docs](https://hyperledger.github.io/fabric-chaincode-java/)
+
 #### Go contract
 
 `fabric-contract-api-go` or `fabric-chaincode-go` should be set in the `go.mod` file.
@@ -208,6 +212,8 @@ Example:
 github.com/hyperledger/fabric-chaincode-go v0.0.0-20210319203922-6b661064d4d9
 github.com/hyperledger/fabric-contract-api-go v1.1.1
 ```
+
+[For more information check the Go chaincode docs](https://pkg.go.dev/github.com/hyperledger/fabric-chaincode-go)
 
 #### Java functional tests
 
